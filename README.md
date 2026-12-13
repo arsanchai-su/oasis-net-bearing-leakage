@@ -43,6 +43,21 @@ python analysis/analysis.py results out
 python analysis/figures.py results out
 ```
 
+## Revision experiments (first-round review)
+
+`notebooks/OASIS_Net_revision_experiments.ipynb` reuses the data, protocol and model code of the main notebook unchanged
+and adds four sensitivity checks. Set `EXPERIMENT` in its first code cell and run all cells on a T4 GPU; each experiment
+writes to its own folder on Drive (`sig2img_leakage_revision_<EXPERIMENT>`) and never touches the published results.
+
+| `EXPERIMENT` | What changes | Results |
+|---|---|---|
+| `PU_ALL20` | all 20 Paderborn measurements per bearing and setting (paper: 6) | `results/revision/PU_ALL20/` |
+| `CWRU_48K` | every CWRU class taken from the 48-kHz drive-end records and decimated to 12 kHz with the same filter | `results/revision/CWRU_48K/` |
+| `WDCNN_TUNE` | WDCNN tuned on validation data over 18 settings, as gradient boosting was | `results/revision/WDCNN_TUNE/` |
+| `MORE_SEEDS` | seeds 3–9 for gradient boosting, WDCNN and OASIS-Lite | `results/revision/MORE_SEEDS/` |
+
+The last cell of the notebook writes `revision_summary.md`, a comparison with the published run.
+
 ## Data
 
 - **CWRU**: Case Western Reserve University Bearing Data Center, <https://engineering.case.edu/bearingdatacenter>.
