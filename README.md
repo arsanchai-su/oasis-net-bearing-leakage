@@ -1,8 +1,12 @@
 # OASIS-Net: Order-Aware, Specimen-Invariant Scalogram Network for Bearing Fault Diagnosis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25148321.svg)](https://doi.org/10.5281/zenodo.25148321)
+
 Code, protocols and results for the paper:
 
 > A. Sukkuea, N. K. Tharu, P. Akkajit. *OASIS-Net: An Order-Aware, Specimen-Invariant Scalogram Network for Bearing Fault Diagnosis under Leakage-Controlled Evaluation.* Submitted to *Machine Learning and Knowledge Extraction* (MDPI), 2026.
+
+Archived release used in the revision: v1.1-revision, https://doi.org/10.5281/zenodo.25148321 (all versions: https://doi.org/10.5281/zenodo.25148320).
 
 ## What is here
 

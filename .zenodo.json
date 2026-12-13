@@ -1,0 +1,11 @@
+{
+  "title": "OASIS-Net: code, protocols and results for leakage-controlled bearing fault diagnosis",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Sukkuea, Arsanchai", "affiliation": "Walailak University"},
+    {"name": "Tharu, Nanda Kumar", "affiliation": "Karnali Academy of Health Sciences"},
+    {"name": "Akkajit, Pensiri", "affiliation": "Prince of Songkla University"}
+  ],
+  "keywords": ["bearing fault diagnosis", "data leakage", "signal-to-image", "benchmarking", "reproducibility"]
+}

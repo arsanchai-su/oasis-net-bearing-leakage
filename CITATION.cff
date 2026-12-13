@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "OASIS-Net: code, protocols and results for leakage-controlled bearing fault diagnosis"
+type: software
+authors:
+  - family-names: Sukkuea
+    given-names: Arsanchai
+    affiliation: Walailak University
+  - family-names: Tharu
+    given-names: Nanda Kumar
+    affiliation: Karnali Academy of Health Sciences
+  - family-names: Akkajit
+    given-names: Pensiri
+    affiliation: Prince of Songkla University
+version: v1.1-revision
+doi: 10.5281/zenodo.25148321
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/arsanchai-su/oasis-net-bearing-leakage"
+keywords:
+  - bearing fault diagnosis
+  - data leakage
+  - signal-to-image
+  - benchmarking
+  - reproducibility
